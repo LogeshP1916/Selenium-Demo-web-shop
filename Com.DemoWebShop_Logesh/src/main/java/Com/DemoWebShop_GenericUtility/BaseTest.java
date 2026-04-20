@@ -44,8 +44,8 @@ public class BaseTest {
 	public Login_page loginPage;
 
 	public Home_page homePage;
-	
-	public WebDriverUtility webDriverUtility= new WebDriverUtility();
+
+	public WebDriverUtility webDriverUtility = new WebDriverUtility();
 
 	@BeforeSuite
 	public void bs() {
@@ -65,15 +65,14 @@ public class BaseTest {
 
 	@BeforeClass
 	public void bc() throws IOException {
-		String browser = fileUtility.readDataFromPropertiesFile("browserName");
+//		String browser = fileUtility.readDataFromPropertiesFile("browserName");
+//
+//		String url = fileUtility.readDataFromPropertiesFile("baseurl");
 
-		String url = fileUtility.readDataFromPropertiesFile("baseurl");
 		
-		
-		/*
-		 * String browser= System.getProperty("browserName"); String url =
-		 * System.getProperty("url");
-		 */
+		  String browser= System.getProperty("browserName"); String url =
+		  System.getProperty("url");
+		 
 
 		if (browser.equalsIgnoreCase("chrome")) {
 			driver = new ChromeDriver();
@@ -86,7 +85,7 @@ public class BaseTest {
 		else if (browser.equalsIgnoreCase("Firefox")) {
 
 			Reporter.log("Firefox brpwser application is not there in your device", true);
-			
+
 			test.log(Status.WARNING, "Browser does exist in your device");
 		}
 
@@ -94,7 +93,7 @@ public class BaseTest {
 			Reporter.log("Provide valid browserName");
 			test.log(Status.FAIL, "Invalid browsername");
 		}
-		
+
 //		test.log(Status.INFO, "browser lanuched");
 		sdriver = driver;
 
@@ -124,7 +123,8 @@ public class BaseTest {
 		homePage = new Home_page(driver);
 
 	}
-  // @Test will execute then only run remaining @after
+
+	// @Test will execute then only run remaining @after
 	@AfterMethod
 	public void Am()
 
@@ -139,7 +139,7 @@ public class BaseTest {
 
 	{
 		System.out.println("@AfterMethod Browser closed");
-		
+
 //		test.log(Status.INFO, "Browser Closed");
 
 		Thread.sleep(2000);
