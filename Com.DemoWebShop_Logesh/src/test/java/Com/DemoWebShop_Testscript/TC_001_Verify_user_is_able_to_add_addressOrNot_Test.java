@@ -13,6 +13,8 @@ public class TC_001_Verify_user_is_able_to_add_addressOrNot_Test extends BaseTes
 
 	@Test
 	public void addAddress() throws EncryptedDocumentException, IOException, InterruptedException {
+		
+		System.out.println( "hi ");
 		webDriverUtility.javaScriptScrollIntoView(driver, homePage.getAddressBtn());
 
 		homePage.getAddressBtn().click();
