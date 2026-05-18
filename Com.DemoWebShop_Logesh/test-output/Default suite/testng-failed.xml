@@ -3,7 +3,7 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Com.DemoWebShop_Testscript.TC_001_Verify_user_is_able_to_add_addressOrNot">
+      <class name="Com.DemoWebShop_Testscript.TC_001_Verify_user_is_able_to_add_addressOrNot_Test">
         <methods>
           <include name="AT"/>
           <include name="bc"/>
@@ -15,7 +15,7 @@
           <include name="bm"/>
           <include name="Am"/>
         </methods>
-      </class> <!-- Com.DemoWebShop_Testscript.TC_001_Verify_user_is_able_to_add_addressOrNot -->
+      </class> <!-- Com.DemoWebShop_Testscript.TC_001_Verify_user_is_able_to_add_addressOrNot_Test -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

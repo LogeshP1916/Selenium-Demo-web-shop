@@ -65,14 +65,13 @@ public class BaseTest {
 
 	@BeforeClass
 	public void bc() throws IOException {
-//		String browser = fileUtility.readDataFromPropertiesFile("browserName");
-//
-//		String url = fileUtility.readDataFromPropertiesFile("baseurl");
+		String browser = fileUtility.readDataFromPropertiesFile("browserName");
 
-		
-		  String browser= System.getProperty("browserName"); String url =
-		  System.getProperty("url");
-		 
+		String url = fileUtility.readDataFromPropertiesFile("baseurl");
+
+//		
+//		  String browser= System.getProperty("browserName"); String url =
+//		  System.getProperty("url");
 
 		if (browser.equalsIgnoreCase("chrome")) {
 			driver = new ChromeDriver();
